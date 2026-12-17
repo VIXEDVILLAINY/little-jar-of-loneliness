@@ -3,4 +3,4 @@
 
 I lament those who still hold a firm grip on their sanity, and yet I crave that very same stability... maybe I truthfully am just an aimless moron with an unquenchable desire for entertaining bloodshed...
 
-![](https://media.discordapp.net/attachments/1379057306548965419/1583007175499055104/Untitled33_20261216202033.png?ex=6b24d1d1&is=6b238051&hm=611de38360b9fac6a5b76277f44ed48b6648c1e644f8296b2c7e8463e2a5efd6&format=webp&quality=lossless)
+![](https://media.discordapp.net/attachments/1379057306548965419/1583010215593517107/Untitled33_20261217003708.png?ex=6b24d4a6&is=6b238326&hm=6bdf9564b87e5cda3708cfb9964debbdfc77ab0c2e91aafd27c3e15b607d8e52&format=webp&quality=lossless)
